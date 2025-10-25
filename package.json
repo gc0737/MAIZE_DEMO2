@@ -1,14 +1,19 @@
 {
-  "name": "parcel-vanilla-starter",
-  "private": true,
-  "version": "0.0.0",
-  "source": "src/index.html",
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "name": "my-library",
+  "version": "1.0.0",
+  "source": "src/Main.js",
+  "main": "dist/Maize.js",
+  "module": "dist/module.js",
+  "types": "dist/types.d.ts",
   "scripts": {
-    "start": "parcel",
+    "watch": "parcel watch",
     "build": "parcel build"
   },
-  "dependencies": {},
   "devDependencies": {
-    "parcel": "^2.14.0"
+    "@types/jquery": "^3.5.33",
+    "parcel": "^2.16.0"
   }
 }
